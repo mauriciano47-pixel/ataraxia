@@ -63,7 +63,9 @@ export function EditProfileModal({
               value={emailInput}
               onChangeText={setEmailInput}
               keyboardType="email-address"
+              autoComplete="email"
               autoCapitalize="none"
+              autoCorrect={false}
               placeholder="tu.correo@ejemplo.com"
               placeholderTextColor="rgba(212, 175, 55, 0.40)"
             />
