@@ -3,7 +3,7 @@
   "specVersion": "1.5",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-21T06:15:40.537079+00:00",
+    "timestamp": "2026-12-06T23:19:37.003991+00:00",
     "tools": [
       {
         "vendor": "V-GUARD Sentinel",
@@ -14,7 +14,7 @@
     "component": {
       "type": "application",
       "name": "ataraxia",
-      "lockfileSha256": "0bc0cdcca2a157d13a5609dd7949ea387ef09c8a0111ea182cccd9d2ae5f9759"
+      "lockfileSha256": "da673e7f0fabe552487d9f17a0922f79b35a95a7c7de1bc50f9bb5ed418a0aaf"
     }
   },
   "components": [
